@@ -1,7 +1,14 @@
 # barebone-setup
 My (opinionated) Barebone setup for any new Machine.
 
-# Setup Intructions
+# Quick one-command Setup Intructions
+
+## Quick Setup All:
+- Make the init.sh file executable, Command: `chmod +x ./init.sh`
+- Run the init.sh file, Command: `./init.sh`
+- Done
+
+# Individual Setup Instructions
 
 ## Zsh
 ### Setup Instruction:
