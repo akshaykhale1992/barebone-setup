@@ -106,6 +106,13 @@ main() {
   setup_tmux
   setup_neovim
 
+  log "Installing Rust..."
+  curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+  echo
+  log "Installing Bun..."
+  curl -fsSL https://bun.sh/install | sh
+  echo
+
   log "All done."
   echo
   echo "Next steps:"
