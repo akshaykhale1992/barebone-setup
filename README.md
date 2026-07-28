@@ -1,6 +1,14 @@
 # barebone-setup
 My (opinionated) Barebone setup for any new Machine.
 
+## Stack
+- ZSH
+- Starship Shell
+- Tmux
+- Neovim
+- Rust
+- Bun
+
 # Quick one-command Setup Intructions
 
 ## Quick Setup All:
